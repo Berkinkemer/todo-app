@@ -2,8 +2,8 @@
 
 React + TypeScript ile geliştirilmiş, verileri tarayıcıda kalıcı olarak saklayan modern bir görev yönetimi uygulaması.
 
-##   Canlı Demo
-> Yayınlandıktan sonra Netlify linki buraya eklenecek.
+## 🚀 Canlı Demo
+🔗 **[https://berkin-todo-app.netlify.app/](https://berkin-todo-app.netlify.app/)**
 
 ##   Ekran Görüntüsü
 ![Ekran Görüntüsü](./screenshot.png)
